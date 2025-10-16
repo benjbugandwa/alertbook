@@ -1,0 +1,9 @@
+ADRESSE EMAIL DE CONTACT
+--------------------------
+email: alertbookmanager@gmail.com
+mot de passe: _ClusterPr0tecti0N
+
+PARAMETRES DE CONNEXION A L'ESPACE CLIENT ovh.com
+-------------------------------------------------
+Identifiant: bk1266669-ovh
+Mot de passe: $.Lana17122023Ayag.$

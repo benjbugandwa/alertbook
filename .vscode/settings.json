@@ -1,0 +1,14 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 5432,
+            "askForPassword": true,
+            "driver": "PostgreSQL",
+            "name": "connection_alertbook",
+            "database": "alertbook_db",
+            "username": "postgres"
+        }
+    ]
+}
